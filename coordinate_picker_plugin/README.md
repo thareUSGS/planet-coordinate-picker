@@ -34,8 +34,8 @@ Do not search the QGIS Plugin Repository for this plug-in.
 
 See [CHANGELOG.md](CHANGELOG.md) for release history and unreleased changes.
 
-Author: Copilot A.I. (as defined by Trent Hare)
+Author: Copilot A.I. Luna-6 (as defined by Trent Hare)
 
 ## License and attribution
 
-This plug-in is distributed under the GNU General Public License, version 3.0 only; see [LICENSE](LICENSE). Its workflow was informed by [Coordinate Picker](https://github.com/mellow2334/coordinate-picker) by Shyam Mishra, which is also licensed under GPL-3.0. This implementation was written independently and does not copy source files from the original project.
+This plug-in is distributed under the GNU General Public License, version 3.0; see [LICENSE](LICENSE) and owes it heritage from the original [Coordinate Picker](https://github.com/mellow2334/coordinate-picker) by Shyam Mishra, which is also licensed under GPL-3.0.
